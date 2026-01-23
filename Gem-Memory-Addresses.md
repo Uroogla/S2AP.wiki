@@ -2,6 +2,8 @@ Below is the bitmask for a save file that has collected every gem.  Notes are ma
 
 Be careful about endianness.  PSX uses little endian, meaning that the if the word at 0x67300 is 0x12345678, then the byte at 0x67300 is 0x78, not 0x12.
 
+Some emulators will expect the use of memory addresses beginning with 0x8 rather than 0x0.  Duckstation generally works best writing to 0x0, but under normal circumstances, the values should be synced.
+
 ## Glimmer
 Glimmer pre-Moneybags
 ```
