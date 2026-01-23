@@ -7,14 +7,14 @@ Glimmer pre-Moneybags
 0x0006acae   0xffffffff   32
 0x0006acb2   0x000000ff    8
 0x0006acb6   0x00000000
-0x0006acba   0x013fe000   10```   -> 76 of 133
+0x0006acba   0x013fe000   10 -> 76 of 133```
 
 Glimmer without climb
 ```0x0006acaa   0xffffffc0   26
 0x0006acae   0xffffffff   32
 0x0006acb2   0xffffffff   32
 0x0006acb6   0x1f881fff   20
-0x0006acba   0x013ffc00   13```   -> 123 of 133
+0x0006acba   0x013ffc00   13   -> 123 of 133```
 
 Glimmer climb gems
 ```0x0006acaa   0x00000000
@@ -35,7 +35,7 @@ Summer Forest pre-swim
 0x0006ac8c   0x00000c67    7
 0x0006ac90   0x1e07f000   11
 0x0006ac94   0xc0017dff   17
-0x0006ac98   0x00000007    3```  -> 59 of 138
+0x0006ac98   0x00000007    3 -> 59 of 138```
 
 Summer Forest post-swim total
 ```0x0006ac84   0xfbefefe1   25
@@ -43,7 +43,7 @@ Summer Forest post-swim total
 0x0006ac8c   0x1fc0fe7f   21
 0x0006ac90   0x1ffff000   17
 0x0006ac94   0xffffffff   32
-0x0006ac98   0x00000007    3```  -> 120 of 138
+0x0006ac98   0x00000007    3 -> 120 of 138```
 
 Summer Forest post-swim only
 ```0x0006ac84   0x03efefe1   
@@ -84,7 +84,7 @@ Idol No Swim Gems  (149)
 0x0006accc   0x0d4ff7f8   20
 0x0006acd0   0xbdfffc03   22
 0x0006acd4   0xfffe001f   20
-0x0006acd8   0x0000003f    6```  -> 123
+0x0006acd8   0x0000003f    6  -> 123```
 
 Idol Swim Gems
 ```0x0006acc4   0x001f8000    6
@@ -102,7 +102,7 @@ Colossus Gem Mask
 0x0006acee   0xffffbffe   30
 0x0006acf2   0x8fffffff   29
 0x0006acf6   0xffffffbf   31
-0x0006acfa   0x1c0001ff   12```   137
+0x0006acfa   0x1c0001ff   12   137```
 
 Colossus Life Bottle
 `0x0006acfa   0x00400000`
@@ -112,7 +112,7 @@ Hurricos Gem Mask   (114)
 0x0006ad08   0xffffc1ff   27
 0x0006ad0c   0xdf8bffff   27 (0x00040000 is strong chest)
 0x0006ad10   0x1bf7ffff   27
-0x0006ad14   0x00000008    1```   114
+0x0006ad14   0x00000008    1   114``` 
 
 Hurricos Life Bottle
 `0x0006ad0c   0x20000000`
@@ -123,7 +123,7 @@ Aquaria Pre-Sub Gems   137 total gems
 0x0006ad2c   0x00000003    2
 0x0006ad30   0x00000000
 0x0006ad34   0x00000040    1
-0x0006ad38   0x007fffb0   18```   66
+0x0006ad38   0x007fffb0   18    66```
 
 Aquaria Post-Sub Gems   (2 strong chests)
 ```0x0006ad24   0x73ff807c   19
@@ -131,7 +131,7 @@ Aquaria Post-Sub Gems   (2 strong chests)
 0x0006ad2c   0x100ffffc   19
 0x0006ad30   0xffffeff0   27 (0x00001000 is sub tunnel strong chest)
 0x0006ad34   0x0000003f    6
-0x0006ad38   0x00000000      (0x00000040 is 4 shark strong chest)```     71
+0x0006ad38   0x00000000      (0x00000040 is 4 shark strong chest)    71```
 
 Aquaria Life Bottle
 `0x0006ad2c   0x20000000`
@@ -141,13 +141,13 @@ Sunny Beach non-climb
 0x0006ad50   0x6fffffff  30 (0x10000000 is strong chest)
 0x0006ad54   0x83fffffc  25
 0x0006ad58   0xffe0fffb  26
-0x0006ad5c   0x000003ff  10```   109
+0x0006ad5c   0x000003ff  10    109``` 
 
 Sunny Beach climb
 ```0x0006ad4c   0x00000000
 0x0006ad50   0x80000000   1 
 0x0006ad54   0x7c000003   7
-0x0006ad58   0x00080000   1```   118
+0x0006ad58   0x00080000   1    118``` 
 
 Autumn Plains (106)
 No reqs
@@ -156,7 +156,7 @@ No reqs
 0x0006adac   0x0000001f    5
 0x0006adb0   0x83cc0000    7
 0x0006adb4   0xe000000f    7
-0x0006adb8   0x00000003    2```   45
+0x0006adb8   0x00000003    2    45```
 
 6 orbs/whirlwind
 ```0x0006ada4   0x00000000    0   (0x00000100 = breaking orb wall)
@@ -164,7 +164,7 @@ No reqs
 0x0006adac   0x00000000    0
 0x0006adb0   0x00030000    2
 0x0006adb4   0x00000000    0
-0x0006adb8   0x00000000    0```   4
+0x0006adb8   0x00000000    0    4```
 
 climb
 ```0x0006ada4   0x00000000    0   
@@ -172,7 +172,7 @@ climb
 0x0006adac   0x00000060    2
 0x0006adb0   0x00300000    2
 0x0006adb4   0x00000000    0
-0x0006adb8   0x00000000    0```   12
+0x0006adb8   0x00000000    0    12```
 
 8 orbs
 ```0x0006ada4   0x00000000    0   (0x00000200 = breaking Gulp skip wall)
@@ -180,7 +180,7 @@ climb
 0x0006adac   0xffffff80   25
 0x0006adb0   0x1c00ffe3   16
 0x0006adb4   0x00020000    1
-0x0006adb8   0x00000000    0```   42
+0x0006adb8   0x00000000    0    42``` 
 
 Shady Access
 ```0x0006ada4   0x00000000    0   
@@ -188,7 +188,7 @@ Shady Access
 0x0006adac   0x00000000    0
 0x0006adb0   0x0000001c    3
 0x0006adb4   0x00000000    0
-0x0006adb8   0x00000000    0```    3
+0x0006adb8   0x00000000    0    3``` 
 
 Autumn life bottle:
 `0x0006adb0   0x40000000`
@@ -210,13 +210,13 @@ Pre-Moneybags
 ```0x0006adf0   0x3ffffc00  20
 0x0006adf4   0x0000ffff  16
 0x0006adf8   0x00ff8000   9
-0x0006adfc   0x7fffff00  23```    68
+0x0006adfc   0x7fffff00  23    68``` 
 
 Post-Moneybags
 ```0x0006adf0   0xc0000000   2
 0x0006adf4   0xffff0000  16
 0x0006adf8   0xff000007  11
-0x0006adfc   0x000000ff   8```    37
+0x0006adfc   0x000000ff   8    37``` 
 
 Life Bottle
 `0x0006adfc   0x80000000`
@@ -240,7 +240,7 @@ Pre-climb
 0x0006ae32   0xf000007f  11
 0c0006ae36   0xeffafff9  27   (0x00050000 1+2 strong chests)
 0x0006ae3a   0x8f003fff  19   (0x00800000 first balloon)
-0x0006ae3e   0x00010000   1```   109
+0x0006ae3e   0x00010000   1    109```
 
 Post-climb
 ```0x0006ae2a   0x00000000   0
@@ -248,7 +248,7 @@ Post-climb
 0x0006ae32   0x00000000   0
 0c0006ae36   0x00000006   2   
 0x0006ae3a   0x00000000   0   (0x40000000 ? bottle)
-0x0006ae3e   0x0ffe3ffe  24   (0x00000001 3 strong chest)``` 109
+0x0006ae3e   0x0ffe3ffe  24   (0x00000001 3 strong chest)   26```
 
 Life bottle
 `0x0006ae3a   0x00200000`
@@ -271,7 +271,7 @@ Pre-Headbash
 0x0006ae90   0x01ffffff  25
 0x0006ae94   0xf0000000   4
 0x0006ae98   0xfbf005ff  21   (? bottle 0x00002000)
-0x0006ae9c   0x00000e7f  10```   115
+0x0006ae9c   0x00000e7f  10    115```
 
 Headbash
 ```0x0006ae88   0x00000000
@@ -295,7 +295,7 @@ Post-Elevator
 ```0x0006aeaa   0xfc000000   6
 0x0006aeae   0x00000fff  12
 0x0006aeb2   0xf8000000   5
-0x0006aeb6   0x38fe000f  14```   37
+0x0006aeb6   0x38fe000f  14   37```
 
 Life Bottle Next to Moneybags
 `0x0006aeb6   0x01000000`
@@ -312,7 +312,7 @@ Gem Mask
 0x0006aed2   0xffffffff  32
 0x0006aed6   0x000003ff  10
 0x0006aeda   0xfffffff8  29
-0x0006aede   0x00ffffff  24```   115
+0x0006aede   0x00ffffff  24    115``` 
 
 Life Bottle
 `0x0006aede   0x01000000`
@@ -324,14 +324,14 @@ Pre-headbash
 0x0006af28   0xfff0001f  17
 0x0006af2c   0x000007ff  11
 0x0006af30   0x001c0006   5
-0x0006af34   0x00800000   1```   44
+0x0006af34   0x00800000   1    44``` 
 
 Pre-40 orb
 ```0x0006af24   0x000f8000   5   (headbash orb 0x00100000)
 0x0006af28   0x000fffe0  15
 0x0006af2c   0xffe0f800  16
 0x0006af30   0x0003fff9  16   (headbash chest 0x00200000)
-0x0006af34   0x00000000```       52   
+0x0006af34   0x00000000     52``` 
 
 Post-40 orb
 ```0x0006af24   0x00000000   
@@ -347,7 +347,7 @@ Gem Mask
 0x0006af54   0xffffffff  32
 0x0006af58   0xf87fffff  28
 0x0006af5c   0x003fffff  22
-0x0006af60   0x00000060   2```   139
+0x0006af60   0x00000060   2     139```
 
 Life bottle by Basil
 `0x0006af60   0x00001000`
@@ -382,7 +382,7 @@ Gem Mask
 0x0006afb4   0x000000ff   8
 0x0006afb8   0xfffff000  20
 0x0006afbc   0xff03f9fd  23   (strong chest 0x00000002, ? bottle 0x00000400)
-0x0006afc0   0x0083ffff  19```   127
+0x0006afc0   0x0083ffff  19    127``` 
 
 
 Metropolis (126)
