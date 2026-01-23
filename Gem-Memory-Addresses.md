@@ -3,30 +3,38 @@ Below is the bitmask for a save file that has collected every gem.  Notes are ma
 Be careful about endianness.  PSX uses little endian, meaning that the if the word at 0x67300 is 0x12345678, then the byte at 0x67300 is 0x78, not 0x12.
 
 Glimmer pre-Moneybags
-```0x0006acaa   0xffffffc0   26
+```
+0x0006acaa   0xffffffc0   26
 0x0006acae   0xffffffff   32
 0x0006acb2   0x000000ff    8
 0x0006acb6   0x00000000
-0x0006acba   0x013fe000   10 -> 76 of 133```
+0x0006acba   0x013fe000   10 -> 76 of 133
+```
 
 Glimmer without climb
-```0x0006acaa   0xffffffc0   26
+```
+0x0006acaa   0xffffffc0   26
 0x0006acae   0xffffffff   32
 0x0006acb2   0xffffffff   32
 0x0006acb6   0x1f881fff   20
-0x0006acba   0x013ffc00   13   -> 123 of 133```
+0x0006acba   0x013ffc00   13   -> 123 of 133
+```
 
 Glimmer climb gems
-```0x0006acaa   0x00000000
+```
+0x0006acaa   0x00000000
 0x0006acae   0x00000000
 0x0006acb2   0x00000000
 0x0006acb6   0x0077e000   9
-0x0006acba   0x00400000   1```
+0x0006acba   0x00400000   1
+```
 
 Glimmer empty spots - these do not contain gems
-```0x0006acaa   0x0000003f
+```
+0x0006acaa   0x0000003f
 0x0006acb6   0xe0000000
-0x0006acba   0xfe8003ff```
+0x0006acba   0xfe8003ff
+```
 
 
 Summer Forest pre-swim
