@@ -21,12 +21,12 @@ Summer Forest: Gem 23 requires swim.
 Summer Forest: Gem 24 requires swim.
 Summer Forest: Gem 25 requires swim.
 Summer Forest: Gem 26 requires swim.
-Summer Forest: Gem 40 requires swim.
 Summer Forest: Gem 41 requires swim.
 Summer Forest: Gem 42 requires swim.
 Summer Forest: Gem 43 requires swim.
 Summer Forest: Gem 44 requires swim.
 Summer Forest: Gem 45 requires swim.
+Summer Forest: Gem 46 requires swim.
 Summer Forest: Gem 57 requires swim.
 Summer Forest: Gem 58 requires swim.
 Summer Forest: Gem 61 requires swim.
