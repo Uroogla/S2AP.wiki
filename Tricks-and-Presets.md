@@ -117,8 +117,8 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
     - Logic expects using a double jump to skip the headbash lock in Winter Tundra.
     - Included in the following presets:
       - Medium Tricks
-  - Winter Tundra Inside Castle with Snowball Proxy
-    - Logic expects using a proxy on the snowball fodder to skip the headbash lock in Winter Tundra.
+  - Winter Tundra Inside Castle with Penguin Proxy
+    - Logic expects using a proxy on the penguin fodder to skip the headbash lock in Winter Tundra.
     - Not included in any presets.
   - Winter Tundra Out of Bounds with Double Jump
     - Logic expects using double jump from the top of the stairs to get out of bounds. Grants access to the waterfall orb without swim, and to other levels with additional tricks.
@@ -134,4 +134,8 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
   - Winter Tundra Glide into Levels from Out of Bounds
     - Logic expects using an out of bounds glide to enter Dragon Shores, Metropolis, Canyon Speedway, and Cloud Temples, if the level is not locked by a key. Requires one of the tricks to get out of bounds.
     - Not included in any presets.
-- Metropolis (TBD)
+- Metropolis
+  - Metropolis Ox Orb without Climb
+    - Logic expects using superfly and breaking the height cap to reach the ox area without climb. This uses double jump inputs but is possible without double jump unlocked.
+    - Included in the following presets:
+      - Medium Tricks.
