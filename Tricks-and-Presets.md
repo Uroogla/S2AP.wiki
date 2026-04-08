@@ -46,9 +46,9 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
     - Logic expects using the superfly powerup to complete indoor lamps without climb. Grants logical access to all climb-locked areas.
     - Included in the following presets:
       - Medium Tricks
-- Sunny Beach (Subject to Change)
+- Sunny Beach
   - Sunny Beach First Turtle Proxy
-    - Logic expects proxying off the first turtle to skip to Turtle Soup without climb and the end of level without swim.
+    - Logic expects proxying off the first turtle to skip any room without swim, including turtle soup.
     - Not included in any presets.
   - Sunny Beach Final Turtle Proxy
     - Logic expects proxying off the final turtle to skip to Turtle Soup without climb.
