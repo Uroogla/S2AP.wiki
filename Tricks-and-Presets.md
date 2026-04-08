@@ -138,4 +138,4 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
   - Metropolis Ox Orb without Climb
     - Logic expects using superfly and breaking the height cap to reach the ox area without climb. This uses double jump inputs but is possible without double jump unlocked.
     - Included in the following presets:
-      - Medium Tricks.
+      - Medium Tricks
