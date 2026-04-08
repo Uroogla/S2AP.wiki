@@ -58,6 +58,10 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
     - Included in the following presets:
       - Easy Tricks
       - Medium Tricks
+  - Sunny Beach Middle Ladders with Nothing
+    - Logic expects using a careful glide to skip ladders in the middle rooms.
+    - Included in the following presets:
+      - Medium Tricks
 - Aquaria Towers
   - Aquaria Towers First Tunnel with Double Jump
     - Logic expects using double jump to get gems in the first tunnel without swim.
