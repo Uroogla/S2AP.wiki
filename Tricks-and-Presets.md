@@ -115,7 +115,33 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
     - Logic expects using a double jump to skip the ladder by the cowlek pen.
     - Included in the following presets:
       - Medium Tricks
-- Magma Cone (TBD)
+- Magma Cone
+  - Magma Cone Pass Start with Double Jump
+    - Logic expects using a double jump to clear the gap at the start without climb.
+    - Included in the following presets:
+      - Easy Tricks
+      - Medium Tricks
+  - Magma Cone Pass Start with Nothing
+    - Logic expects using a careful glide to clear the gap at the start without climb.
+    - Included in the following presets:
+      - Medium Tricks
+  - Magma Cone Second Level with Double Jump
+    - Logic expects using a double jump to reach the second level without climb.
+    - Included in the following presets:
+      - Easy Tricks
+      - Medium Tricks
+  - Magma Cone Popcorn Area with Double Jump
+    - Logic expects using a double jump to reach the popcorn orbs without climb.
+    - Included in the following presets:
+      - Medium Tricks
+  - Magma Cone Moneybags with Double Jump
+    - Logic expects using a double jump to reach the Moneybags area without climb.
+    - Included in the following presets:
+      - Medium Tricks
+  - Magma Cone Skip Elevator with Double Jump
+    - Logic expects using a double jump to skip the elevator without climb.
+    - Included in the following presets:
+      - Medium Tricks
 - Winter Tundra
   - Winter Tundra Inside Castle with Double Jump
     - Logic expects using a double jump to skip the headbash lock in Winter Tundra.
