@@ -763,11 +763,11 @@ Sunny Beach: Gem 74 requires swim.
 Sunny Beach: Gem 118 requires swim.
 Autumn Plains: Gem 25 requires access to the Metro Speedway portal.
 Autumn Plains: Gem 26 requires access to the Metro Speedway portal.
-Autumn Plains: Gem 90 requires swim.
-Autumn Plains: Gem 91 requires swim.
-Autumn Plains: Gem 92 requires swim.
-Autumn Plains: Gem 93 requires swim.
-Autumn Plains: Gem 94 requires swim.
+Autumn Plains: Gem 96 requires swim.
+Autumn Plains: Gem 97 requires swim.
+Autumn Plains: Gem 98 requires swim.
+Autumn Plains: Gem 99 requires swim.
+Autumn Plains: Gem 100 requires swim.
 Autumn Plains: Gem 83 requires access to the orb wall.
 Autumn Plains: Gem 84 requires access to the orb wall.
 Autumn Plains: Gem 11 requires access beyond the ladder.
