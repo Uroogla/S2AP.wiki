@@ -21,24 +21,28 @@ A .apworld file is, fundamentally, a renamed .zip file, with the game's name as 
 
 Features that change the logic, add new checks, or give the players more options will modify the APWorld.  It is especially important to be careful when modifying items and locations.  Archipelago is reliant on the ID numbers of each item and location, more than the names.  This means that any action that changes these ID numbers in the APWorld will create incompatibilities with older clients.  This may be necessary, but it should always be undertaken with care to maximize version compatibility.]
 
+Client implementations that are run through the Archipelago Launcher, such as Bizhawk client code, are also included in the .apworld. Spyro 2 contains an Bizhawk client, as well as a standalone one described later.
+
 The APWorld also provides rules to create a patch file for the ROM, if needed.  Spyro 2 does not currently use patch files, though these are planned for the future.
 
 ## Client
-Most games support a client, which sends messages to and receives messages from the AP server for an ongoing multiworld.  The client also typically handles interfacing with the game itself.  While the packets for engaging with the server are standardized, the remaining client specifications are much looser.  Most games extend the common client or Bizhawk client, but Spyro 2 uses a standalone C# client made to connect to Duckstation.  This supports Windows only at this time - Photon does not appear to work with Duckstation, so the only known Linux solution involves a full Docker setup.
+Most games support a client, which sends messages to and receives messages from the AP server for an ongoing multiworld.  The client also typically handles interfacing with the game itself.  While the packets for engaging with the server are standardized, the remaining client specifications are much looser.  Most games extend the common client or Bizhawk client, but Spyro 2 uses a dual approach. Players may choose between a standalone C# client made to connect to Duckstation, and a Bizhawk client run through the Archipelago Launcher.  This allows both Windows and Linux support, with Duckstation working through Wine and Bizhawk natively.
 
-The client relies on 3 C# libraries:
+The Duckstation client relies on 3 C# libraries:
 - https://github.com/ArchipelagoMW/Archipelago.MultiClient.Net provides a framework for C# projects interacting with the Archipelago server.
 - Archipelago.Core provides a wrapper around the multiclient while also providing a memory library for reading from and writing to arbitrary processes' memory addresses.  The main project can be found at https://github.com/ArsonAssassin/Archipelago.Core, though Spyro 2 currently uses a fork at https://github.com/Uroogla/Archipelago.Core/tree/1.3.0 (note the 1.3.0 branch specifically).  This may change in the future.
 - https://github.com/ArsonAssassin/Archipelago.Core.AvaloniaGUI/tree/main provides the client UI functionality.
 
 MultiClient and the Avalonia GUI are imported as nuget packages, while the specific fork of Core is added manually.
 
+The Bizhawk client is based on the Ape Escape client, and is mostly a translation of the C# client to Python and the different structure expected there. The goal is to achieve and maintain parity between the two clients - any client-based changes must be made and tested in both places. Most users are on Duckstation.
+
 # Development Setup
 You will need S2AP and Archipelago.Core folders in the same directory, likely corresponding to your personal fork of S2AP and the 1.3.0 branch of Archipelago.Core.
 
-Any Python editor will suffice for APWorld work.  Something with a linter is likely preferable, though there is no strict style guide used.  Imports from Archipelago functions will be labeled as undefined with the current setup.
+Any Python editor will suffice for APWorld work.  Something with a linter is likely preferable, though there is no strict style guide used.  Imports from Archipelago functions will be labeled as undefined with the current setup. Unit tests are easier to run in Pycharm.
 
-For the client use Visual Studio, which must be run as an administrator for testing.
+For the Duckstation client use Visual Studio, which must be run as an administrator for testing.
 1. Open the S2AP project file, not the S2AP.Desktop one.
 2. This should set up a "solution" with 3 projects (S2AP, S2AP.Desktop, and Archipelago.Core). The project has been set up to connect these as needed.
 3. In the Solution Explorer, right click S2AP.Desktop and choose "Set as Startup Project".  This will make the executable run correctly when debugging.
@@ -49,7 +53,7 @@ For the client use Visual Studio, which must be run as an administrator for test
 # Development Process
 Spyro 2 Archipelago uses a versioned release system.  Bugs and feature requests are gathered at https://github.com/Uroogla/S2AP/issues, and then selected for the next version release (done via milestones).  Inclusion of an issue in a milestone is not a commitment to include it, but it signals what is being planned.  Each version has a branch in the main repository, which is merged into main on release.  This helps generate the release notes for each version.
 
-Features should be tested as carefully as possible, although edge cases will generally get through.  Larger features may be tested in a public release candidate.
+Features should be tested as carefully as possible, although edge cases may get through.  Larger features may be tested in a public release candidate.
 
 Merging into main repository is currently set to require code review, though there is no formal process in place for this yet.  Commits should have useful names that make the commit history easy to follow.
 
