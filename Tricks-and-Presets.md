@@ -96,6 +96,11 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
   - Included in the following presets:
     - Easy Tricks
     - Medium Tricks
+- Autumn Plains Hover to Wall
+  - Logic expects a fairly precise glide and hover to the outer wall from standing next to the Zephyr portal.  This is much easier with a charge jump into a glide (hold square and X at the same time).
+  - Included in the following presets:
+    - Easy Tricks
+    - Medium Tricks
 - Autumn Plains Climb Skip
   - Logic expects using the double jump ability on terrain in Autumn Plains to skip climb. This grants access to both sides of the Professor's door in the castle.
   - Included in the following presets:
@@ -225,10 +230,3 @@ Spyro 2 Archipelago version 1.2.0 will support the following tricks.  Players ma
 
 ## Trick Explanations
 [Youtube Playlist](https://youtube.com/playlist?list=PLMSRpdzjQOlDJ1hfT3qUVsGE3QChbvev3&si=NAvgBw6mLP2xV6cR) - Work in Progress
-
-## Additions to v2.0.1 Release Candidate
-- Autumn Plains Hover to Wall
-  - Logic expects a fairly precise glide and hover to the outer wall from standing next to the Zephyr portal.  This is much easier with a charge jump into a glide (hold square and X at the same time).
-  - Included in the following presets:
-    - Easy Tricks
-    - Medium Tricks
